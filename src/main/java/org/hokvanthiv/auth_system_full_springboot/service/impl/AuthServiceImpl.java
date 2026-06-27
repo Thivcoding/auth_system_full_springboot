@@ -53,7 +53,7 @@ public class AuthServiceImpl implements AuthService {
 
         // 3. Set business logic
         user.setPassword(passwordEncoder.encode(request.getPassword()));
-        user.setRole(Role.ROLE_USER);
+        user.setRole(Role.USER);
         user.setEnabled(false);
 
         // 4. Save user

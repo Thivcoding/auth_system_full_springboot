@@ -31,4 +31,9 @@ public class UserController {
                 .data(userMapper.toResponse(user))
                 .build();
     }
+
+    @GetMapping("/test")
+    public  String test(){
+        return  "Test";
+    }
 }
