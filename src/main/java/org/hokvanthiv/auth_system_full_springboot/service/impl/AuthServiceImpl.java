@@ -10,6 +10,7 @@ import org.hokvanthiv.auth_system_full_springboot.entity.Role;
 import org.hokvanthiv.auth_system_full_springboot.mapper.AuthMapper;
 import org.hokvanthiv.auth_system_full_springboot.mapper.UserMapper;
 
+import org.hokvanthiv.auth_system_full_springboot.security.CustomUserDetails;
 import org.hokvanthiv.auth_system_full_springboot.security.JwtService;
 
 import org.hokvanthiv.auth_system_full_springboot.service.*;
@@ -161,4 +162,5 @@ public class AuthServiceImpl implements AuthService {
 
         return "Password reset successful";
     }
+
 }

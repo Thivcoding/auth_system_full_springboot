@@ -9,4 +9,6 @@ public interface UserService {
     User findByEmail(String email);
 
     void enableUser(String email);
+
+    User findOrCreateGoogleUser(String email, String name, String googleId);
 }

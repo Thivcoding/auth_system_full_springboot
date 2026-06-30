@@ -29,4 +29,8 @@ public class User extends BaseEntity {
 
     private Boolean enabled;
 
+    private String provider;
+
+    private String providerId;
+
 }
